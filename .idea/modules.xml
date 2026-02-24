@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/code-ds-alog.iml" filepath="$PROJECT_DIR$/code-ds-alog.iml" />
+      <module fileurl="file://$PROJECT_DIR$/dsa-algo.iml" filepath="$PROJECT_DIR$/dsa-algo.iml" />
     </modules>
   </component>
 </project>

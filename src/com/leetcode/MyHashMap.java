@@ -1,4 +1,5 @@
 package com.leetcode;
+import java.util.HashMap;
 import java.util.LinkedList;
 
 public class MyHashMap {
@@ -60,6 +61,7 @@ public class MyHashMap {
         //add [94,5]
         //get 94
         //get 94
+
 
         myMap.put(94, 5); // The map is now [[1,1]]
         System.out.println(myMap.get(94));    // return 1, The map is now [[1,1], [2,2]]
